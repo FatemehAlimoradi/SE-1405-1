@@ -5,7 +5,7 @@
 
 - Instructor: Dr. Mehran Rivadeh
 - Textbook: Roger S. Pressman, *Software Engineering: A Practitioner's Approach*
-- Contact: `sharif.software.engineering@gmail.com` — Telegram group `t.me/sharif_software_engineering_grp`
+- Contact: `sharif.software.engineering@gmail.com` 
 - Any change to this document will be announced.
 
 ## Grading
