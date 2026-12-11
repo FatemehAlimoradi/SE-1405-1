@@ -5,7 +5,7 @@
 
 - Instructor: Dr. Mehran Rivadeh
 - Textbook: Roger S. Pressman, *Software Engineering: A Practitioner's Approach*
-- Contact: `sharif.software.engineering@gmail.com` 
+- Contact: `sharif.software.engineering@gmail.com` — Telegram group `t.me/sharif_software_engineering_grp`
 - Any change to this document will be announced.
 
 ## Grading
@@ -23,7 +23,7 @@ This semester the four assignments are **four phases of one continuous project**
 
 | # | Topic | Release | Deadline | Folder |
 | --- | --- | --- | --- | --- |
-| 1 | Software process (Pressman ch. 1–7) | Tue 26 Aban 1405 | Fri 27 Azar 1405 | [`Phase1/`](Phase1/) |
+| 1 | Software process (Pressman ch. 1–7) | Tue 26 Aban 1405 | Fri 27 Azar 1405 (extended) | [`Phase1/`](Phase1/) |
 | 2 | Requirements engineering (ch. 8–11) | Fri 20 Azar 1405 | Sun 6 Dey 1405 | [`Phase2/`](Phase2/) |
 | 3 | Design concepts (ch. 12–16) | Mon 7 Dey 1405 | Wed 23 Dey 1405 | [`Phase3/`](Phase3/) |
 | 4 | Quality concepts (ch. 19–24) | Thu 24 Dey 1405 | Sat 10 Bahman 1405 | [`Phase4/`](Phase4/) |
@@ -41,9 +41,9 @@ This semester the four assignments are **four phases of one continuous project**
 
 | # | Date | Topic |
 | --- | --- | --- |
-| 1 | 27 Azar 1405 - 15:00 on CW | Assignment 1 |
-| 2 | 27 Azar 1405 - 15:00 on CW | Assignment 2 |
-| 3 | 11 Dey 1405 - 15:00| Assignment 3 |
+| 1 | Fri 27 Azar 1405, 15:00 (postponed) | Assignment 1 |
+| 2 | Fri 27 Azar 1405, 15:00 | Assignment 2 |
+| 3 | Fri 11 Dey 1405, 15:00 | Assignment 3 |
 
 ## Final exam
 
