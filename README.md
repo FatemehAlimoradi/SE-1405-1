@@ -41,9 +41,9 @@ This semester the four assignments are **four phases of one continuous project**
 
 | # | Date | Topic |
 | --- | --- | --- |
-| 1 | Next week — exact time on CW | Assignment 1 |
-| 2 | Next week — exact time on CW | Assignment 2 |
-| 3 | 11 Dey 1405 | Assignment 3 |
+| 1 | 27 Azar 1405 - 15:00 on CW | Assignment 1 |
+| 2 | 27 Azar 1405 - 15:00 on CW | Assignment 2 |
+| 3 | 11 Dey 1405 - 15:00| Assignment 3 |
 
 ## Final exam
 
