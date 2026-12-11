@@ -14,8 +14,7 @@
 | --- | --- | --- | --- |
 | Assignments (project phases) | 4 | 2.25 | 9 |
 | Quizzes | 3 | 1.5 | 4.5 |
-| Final exam | 1 | 5 | 5 |
-| Project | 1 | 2 | 2 |
+| Final exam | 1 | 7 | 7 |
 | **Total** | | | **20.5** |
 
 ## Assignments
@@ -24,7 +23,7 @@ This semester the four assignments are **four phases of one continuous project**
 
 | # | Topic | Release | Deadline | Folder |
 | --- | --- | --- | --- | --- |
-| 1 | Software process (Pressman ch. 1–7) | — | Fri 27 Azar 1405 | [`Phase1/`](Phase1/) |
+| 1 | Software process (Pressman ch. 1–7) | Tue 26 Aban 1405 | Fri 27 Azar 1405 | [`Phase1/`](Phase1/) |
 | 2 | Requirements engineering (ch. 8–11) | Fri 20 Azar 1405 | Sun 6 Dey 1405 | [`Phase2/`](Phase2/) |
 | 3 | Design concepts (ch. 12–16) | Mon 7 Dey 1405 | Wed 23 Dey 1405 | [`Phase3/`](Phase3/) |
 | 4 | Quality concepts (ch. 19–24) | Thu 24 Dey 1405 | Sat 10 Bahman 1405 | [`Phase4/`](Phase4/) |
@@ -49,10 +48,6 @@ This semester the four assignments are **four phases of one continuous project**
 ## Final exam
 
 As scheduled by the university. Topics and format will be announced.
-
-## Project
-
-Will be announced.
 
 ## Contact
 
